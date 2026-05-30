@@ -17,16 +17,12 @@ Output sheets
 -------------
   1. Raw Data       – cleaned & sorted input readings
   2. Summary        – key scalar metrics (avg, SD, CV, GMI, eA1c, MAGE, TIR tiers,
-                      fasting avg, nocturnal avg, AUC summary)
+                      fasting avg, nocturnal avg, AUC >70 mg/dL, best/worst days)
   3. AUC            – trapezoidal AUC: total / hyper (>180) / hypo (<70), daily-normalised
                       rates, and per-hour breakdown showing where burden concentrates
-  4. Daily          – per-day: reading count, avg glucose, TIR%, TBR%, TAR%
+  4. Daily          – per-day: reading count, avg glucose, TIR%, TBR%, TAR%, AUC
   5. AGP            – hourly 10th/25th/median/75th/90th percentiles
   6. Time Blocks    – 3-hour window averages (8 windows)
-                      fasting avg, nocturnal avg, best/worst days)
-  3. Daily          – per-day: reading count, avg glucose, TIR%, TBR%, TAR%, AUC
-  4. AGP            – hourly 10th/25th/median/75th/90th percentiles
-  5. Time Blocks    – 3-hour window averages (8 windows)
 """
 
 from __future__ import annotations
